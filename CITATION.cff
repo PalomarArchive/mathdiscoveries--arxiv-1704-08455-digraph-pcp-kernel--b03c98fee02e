@@ -13,11 +13,15 @@ abstract: >-
   disproving Conjecture 1 of Y. Bai, S. Fujita, and S. Zhang
   (arXiv:1704.08455v1 / Discrete Mathematics 341(6), 2018), which conjectured
   that every finite simple arc-colored digraph with all cycles properly colored
-  admits a kernel by properly colored paths (PCP-kernel). Proves both compared
-  theorems in Solution.lean and the DigraphPCPKernel library (checked against
-  Challenge.lean via comparator.json) with zero sorry in Solution.lean and the
-  library, zero native_decide, and standard axioms {propext, Classical.choice,
-  Quot.sound} only, via an explicit 7-vertex, 11-arc, 4-color counterexample
-  digraph whose 5 simple directed cycles are all properly colored yet which has
-  no PCP-kernel. Generated and checked by AI systems. No human mathematician
-  has yet refereed the proof.
+  admits a kernel by properly colored paths (PCP-kernel). Proves both target
+  theorems in Solution.lean and the DigraphPCPKernel library with zero sorry in
+  Solution.lean and the library (outside Challenge.lean's 2 intentional Palomar
+  Comparator sorry placeholders), zero native_decide, and standard axioms
+  {propext, Classical.choice, Quot.sound} only, via an explicit 7-vertex,
+  11-arc, 4-color counterexample digraph whose 5 simple directed cycles are all
+  properly colored yet which has no PCP-kernel. Local Lean 4 kernel auditing
+  (DigraphPCPKernel/Verify.lean) and specification matching against
+  Challenge.lean are recorded in DigraphPCPKernel/receipt.json; comparator.json
+  specifies these two target declarations and permitted axioms for Palomar
+  Comparator comparison. Generated and checked by AI systems. No human
+  mathematician has yet refereed the proof.
