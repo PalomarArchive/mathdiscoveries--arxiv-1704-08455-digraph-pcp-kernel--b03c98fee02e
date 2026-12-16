@@ -18,12 +18,12 @@ sources:
   - title: "Disproof of Bai-Fujita-Zhang Conjecture 1 (arXiv:1704.08455v1, PCP-Kernels in Arc-Colored Digraphs)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel"
+    id: "https://doi.org/10.5281/zenodo.25286117"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel"
+    location: "https://doi.org/10.5281/zenodo.25286117"
     relationship: other
     author_endorsement: participated
-    note: "Archive record and source claim ledger stating both compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 2 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Archive record and source claim ledger stating both compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 2 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel."
   - title: "Kernels by properly colored paths in arc-colored digraphs"
     authors:
       - "Yandong Bai"
