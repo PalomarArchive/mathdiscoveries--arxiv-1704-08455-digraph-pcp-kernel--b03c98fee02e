@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel",
+    "DigraphPCPKernel.ce_counterexample"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

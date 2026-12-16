@@ -1,0 +1,48 @@
+{
+  "title": "DigraphPCPKernel: Pure-Kernel Lean 4 Disproof of Bai-Fujita-Zhang Conjecture 1 (arXiv:1704.08455v1)",
+  "upload_type": "software",
+  "description": "Self-contained zero-Mathlib pure-kernel Lean 4 (v4.35.0) formalization disproving Conjecture 1 of Y. Bai, S. Fujita, and S. Zhang (arXiv:1704.08455v1 / Discrete Mathematics 341(6), 2018), which conjectured that every finite simple arc-colored digraph with all cycles properly colored admits a kernel by properly colored paths (PCP-kernel). Proves both compared theorems in Solution.lean and the DigraphPCPKernel library (checked against Challenge.lean via comparator.json) with zero sorry in Solution.lean and the library, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, via an explicit 7-vertex, 11-arc, 4-color loopless digraph whose 5 simple directed cycles are all properly colored yet which admits no PCP-kernel. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "graph theory",
+    "directed graphs",
+    "arc-colored digraphs",
+    "properly colored paths",
+    "PCP-kernel",
+    "digraph kernels"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1016/j.disc.2018.02.014",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1909.12791",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-1-84800-998-1",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s40590-025-00711-1",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

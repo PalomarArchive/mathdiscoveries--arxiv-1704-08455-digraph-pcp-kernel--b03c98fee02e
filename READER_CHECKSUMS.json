@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "03cd866c8ede278fe098b43d787b45925f60616fec96195b8f417b6f47241bec",
+      "source_lines": 38,
+      "reader_sha256": "d15cc60b83576f55603a0599e90e2d91c460180d7642cc607f64d5e73e71850d",
+      "reader_lines": 48,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "DigraphPCPKernel/fidelity.json",
+      "source_sha256": "0d2507567bca166231df85908aaff72237968d5d1cc7cdaf70d26ca720ffd0eb",
+      "source_lines": 73,
+      "reader_sha256": "87c55b3634f6fb114227e24f376b3948de8ff97f71c283df96d8c8f3d3d581a0",
+      "reader_lines": 51,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "DigraphPCPKernel/receipt.json",
+      "source_sha256": "61d87d1ddba54bc3937a5a45e61dd6c397d310263fc3afe924fb3a28bdda9897",
+      "source_lines": 740,
+      "reader_sha256": "f020ab4c8bb29a99a1226091cfe8a41e57dcb6ad36c563bac3a84f68a3580eb5",
+      "reader_lines": 631,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "c4763e0375996b440cf5189bc4f8fe264a92fa235476a37c29e189e8cfdcec1a",
+      "source_lines": 125,
+      "reader_sha256": "a6accd1bbf8d836dd3ed0d50231de5973aab23473889852ca40f33860ed22851",
+      "reader_lines": 127,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "13b80a706bfd3b54d26cbaa651f0928c8fee0f0d1ff1ab4d21cb769c47d9f057",
+      "source_lines": 153,
+      "reader_sha256": "7d16b01170f9b40d70f098c182f84a5ed55742cb325d38d90f1c334f0d946434",
+      "reader_lines": 153,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

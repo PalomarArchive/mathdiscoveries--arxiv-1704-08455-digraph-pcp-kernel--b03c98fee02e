@@ -1,0 +1,2 @@
+'DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigraphPCPKernel.ce_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "target": "DigraphPCPKernel",
+  "sources_sha256": "881393470b8d7864a949667cf3461546c3802f87295643a0a7a412b9b2b6d0dd",
+  "external_hypotheses": [],
+  "open_problems": [],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 2,
+    "specification_definitions": 5,
+    "compared_theorems": 2,
+    "supporting": 0
+  },
+  "discipline": "pure-math",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "is_main": true,
+      "lean_theorem": "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel",
+      "informal_statement": "Bai–Fujita–Zhang Conjecture 1 (arXiv:1704.08455v1, Section 2, Conjecture 1: \"Every arc-colored digraph with all cycles properly colored has a PCP-kernel\") is false: it is not true that every finite simple (loopless) arc-colored digraph in which every directed cycle is properly colored admits a PCP-kernel.",
+      "lean_statement_sha256": "4ca109db1e918642e9b5cc5d91adbcf8a237f2a37028257812f93df6a222c658",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C2",
+      "is_main": true,
+      "lean_theorem": "DigraphPCPKernel.ce_counterexample",
+      "informal_statement": "The explicit 7-vertex, 11-arc, 4-color digraph `(ceAdj, ceCol)` on `Fin 7` (arcs `0→3:0, 0→4:0, 0→5:3, 1→3:2, 2→5:2, 3→0:2, 3→1:1, 3→2:0, 4→0:3, 5→3:1, 5→6:2`) is loopless, uses colors in `{0, 1, 2, 3}`, has every directed cycle properly colored, and admits no PCP-kernel.",
+      "lean_statement_sha256": "11fdb4e0b73cf0a0dc4655f414b6067ff59db1cc74d467b8e015de89f527d450",
+      "nonvacuous_witness": null,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "DigraphPCPKernel.AllCyclesProperlyColored",
+      "kind": "modulo_operator",
+      "file": "Challenge.lean",
+      "line": 46,
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "justification": "The hypothesis 2 ≤ k gives a positive Nat modulus. Adding 1 and 2 modulo k selects the next two cyclic positions, including the closing arc and its comparison to the first. For k = 2 the second successor returns to the start, so the opposite arcs must differ in color."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Disproof of Bai-Fujita-Zhang Conjecture 1 (arXiv:1704.08455v1, PCP-Kernels in Arc-Colored Digraphs)"
+  description: "Bai, Fujita, and Zhang (arXiv:1704.08455v1, Discrete Math. 341(6), 2018, Conjecture 1) conjectured that every finite simple arc-colored digraph in which all directed cycles are properly colored admits a kernel by properly colored paths (PCP-kernel). This self-contained zero-Mathlib pure-kernel Lean 4 package disproves Conjecture 1 via an explicit 7-vertex, 11-arc, 4-color loopless digraph whose 5 simple directed cycles are all properly colored yet which admits no PCP-kernel. Vertex 6 is a sink reachable by properly colored paths from {0, 3, 5}, while on {1, 2, 4} simple properly colored reachability forms the directed 3-cycle 1 -> 2 -> 4 -> 1 with no simple properly colored path to 6. Minimality of 7 vertices or 4 colors is not claimed. Both compared theorems are proved with zero sorry in the proofs, zero native_decide, and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C15", "05C20", "05C69"]
+
+sources:
+  - title: "Disproof of Bai-Fujita-Zhang Conjecture 1 (arXiv:1704.08455v1, PCP-Kernels in Arc-Colored Digraphs)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/arxiv-1704-08455-digraph-pcp-kernel"
+    relationship: other
+    author_endorsement: participated
+    note: "Archive record and source claim ledger stating both compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 2 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Kernels by properly colored paths in arc-colored digraphs"
+    authors:
+      - "Yandong Bai"
+      - "Shinya Fujita"
+      - "Shenggui Zhang"
+    id: "https://arxiv.org/abs/1704.08455v1"
+    type: paper
+    location: "https://arxiv.org/abs/1704.08455v1"
+    relationship: other
+    author_endorsement: n/a
+    note: "arXiv:1704.08455v1 (27 Apr 2017) read in full in the LaTeX source: Section 1 definitions (finite simple digraphs allowing symmetrical arcs, k-cycles for k >= 2, properly colored subdigraphs, PCP-kernels), Section 2 Conjecture 1, and Theorems 1-4. This package refutes Conjecture 1 as stated in that version."
+  - title: "Kernels by properly colored paths in arc-colored digraphs"
+    authors:
+      - "Yandong Bai"
+      - "Shinya Fujita"
+      - "Shenggui Zhang"
+    id: "https://doi.org/10.1016/j.disc.2018.02.014"
+    type: paper
+    location: "https://doi.org/10.1016/j.disc.2018.02.014"
+    relationship: other
+    author_endorsement: n/a
+    note: "Published journal version in Discrete Mathematics 341(6), 1523-1533 (2018), Zbl 1384.05082. Initially unavailable at deposit; full text of the journal version (Elsevier open archive) was subsequently consulted directly during preparation of the companion manuscript, confirming that Conjecture 1 and the PCP-kernel definitions and conventions agree in substance with arXiv:1704.08455v1."
+  - title: "Digraphs: Theory, Algorithms and Applications (2nd edition)"
+    authors:
+      - "Jorgen Bang-Jensen"
+      - "Gregory Gutin"
+    id: "https://doi.org/10.1007/978-1-84800-998-1"
+    type: book
+    location: "https://doi.org/10.1007/978-1-84800-998-1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Cited by arXiv:1704.08455v1 Section 1 (bibitem BG2008, 'Springer Verlag, London, 2008') for standard digraph terminology not defined in that paper; this package follows the same convention for finite simple digraphs. Identified as the second edition, Springer London (Springer Monographs in Mathematics), Zbl 1170.05002, doi:10.1007/978-1-84800-998-1. Bibliographic record inspected; book text not read directly."
+  - title: "H-Kernels by Walks"
+    authors:
+      - "Hortensia Galeana-Sanchez"
+      - "Hugo Rincon-Galeana"
+      - "Ricardo Strausz"
+    id: "https://arxiv.org/abs/1909.12791"
+    type: paper
+    location: "https://arxiv.org/abs/1909.12791"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (litsearch C3): arXiv:1909.12791 / Graphs and Combinatorics 38 (2022), doi:10.1007/s00373-022-02469-z. Full LaTeX source inspected; proves every H-colored digraph whose cycles are H-cycles admits an H-kernel by walks (resolving the walk analogue and 2-color case of Bai et al. while explicitly noting the simple-path conjecture remains open)."
+  - title: "H-kernels in H-colored digraphs without (xi_1, xi, xi_2)-H-subdivisions of C_3"
+    authors:
+      - "Felipe Hernandez-Lorenzana"
+      - "Rocio Sanchez-Lopez"
+    id: "https://arxiv.org/abs/2006.03691"
+    type: paper
+    location: "https://arxiv.org/abs/2006.03691"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (litsearch C4): arXiv:2006.03691 / Appl. Math. Comput. 426 (2022), doi:10.1016/j.amc.2022.127089; studies sufficient conditions for H-kernels and PCP-kernels via color-class digraphs."
+  - title: "(k, H)-kernels in nearly tournaments"
+    authors:
+      - "Hortensia Galeana-Sanchez"
+      - "Miguel Tecpa-Galvan"
+    id: "https://arxiv.org/abs/2108.01168"
+    type: paper
+    location: "https://arxiv.org/abs/2108.01168"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (litsearch C5): arXiv:2108.01168 (2021), Zbl 1564.05096; studies (k, H)-kernels in nearly tournaments without resolving Bai-Fujita-Zhang Conjecture 1."
+  - title: "The theorem of Richardson and its generalizations: a survey"
+    authors:
+      - "Ilan A. Goldfeder"
+      - "Miguel Tecpa-Galvan"
+    id: "https://doi.org/10.1007/s40590-025-00711-1"
+    type: paper
+    location: "https://doi.org/10.1007/s40590-025-00711-1"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background: Bol. Soc. Mat. Mex. 31 (2025), Art. 32, doi:10.1007/s40590-025-00711-1; survey of Richardson's theorem and generalizations citing Bai et al. (2018). Initially unavailable at deposit; Section 7.3 was subsequently consulted directly during preparation of the companion manuscript and reports no resolution of Conjecture 1."
+
+related_formalizations: []
+
+status:
+  scope: "Disproves Bai-Fujita-Zhang Conjecture 1 (arXiv:1704.08455v1, Section 2: every finite simple arc-colored digraph with all cycles properly colored has a PCP-kernel) in self-contained zero-Mathlib pure-kernel Lean 4 (v4.35.0) via an explicit 7-vertex, 11-arc, 4-color loopless digraph (ceAdj, ceCol). Both compared declarations in Challenge.lean / Solution.lean / comparator.json (not_all_cycles_pc_has_pcp_kernel, ce_counterexample) are proved unconditionally with zero sorry in Solution.lean and the library (outside Challenge.lean's 2 intentional Comparator placeholders), zero native_decide, and standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+    - method: agent
+      framework: "AI systems (back-translation and initial statement-fidelity audit)"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local sandboxed seats"
+    - method: agent
+      framework: "AI systems (statement-fidelity audit of the re-frozen specification)"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local sandboxed seat"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Colors are encoded in Nat (with the counterexample using {0, 1, 2, 3}, proved via ceCol u v < 4) rather than {1, ..., m}. Finite simple digraphs are encoded on Fin n with adj : Fin n -> Fin n -> Prop (at most one arc per ordered pair) and irreflexivity (no self-loops), permitting symmetrical/antiparallel arcs (2-cycles), matching Section 1 of arXiv:1704.08455v1 and Bang-Jensen & Gutin (2008). Vertex subsets in IsPCPKernel are encoded as predicates S : Fin n -> Prop (classically equivalent to Finset (Fin n))."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via DigraphPCPKernel/Verify.lean (2 compared theorems; Solution.lean and the library use zero sorry, zero native_decide, and standard axioms only, while Challenge.lean holds the 2 intentional Palomar Comparator sorry placeholders). An automated statement-fidelity assessment documented in DigraphPCPKernel/fidelity.json mapped both compared Lean theorem statements and specification definitions against their informal mathematical statements, domain/quantifier signoffs, and footgun checks (internal auditor session entries and raw verdicts are omitted from this archive). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "DigraphPCPKernel"
+  theorems:
+    - name: "not_all_cycles_pc_has_pcp_kernel"
+      informal: "Bai-Fujita-Zhang Conjecture 1 (arXiv:1704.08455v1, Section 2, Conjecture 1: every finite simple arc-colored digraph with all cycles properly colored has a PCP-kernel) is false."
+    - name: "ce_counterexample"
+      informal: "The explicit 7-vertex, 11-arc, 4-color loopless digraph (ceAdj, ceCol) has all directed cycles properly colored yet admits no PCP-kernel."

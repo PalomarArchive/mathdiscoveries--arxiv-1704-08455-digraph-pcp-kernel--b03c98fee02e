@@ -1,0 +1,631 @@
+{
+  "status": "PASS",
+  "verify_file": "DigraphPCPKernel/Verify.lean",
+  "print_axioms_statements": 2,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "DigraphPCPKernel.AllCyclesProperlyColored",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 2,
+    "exact_lean_claims": 2,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 2,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "DigraphPCPKernel",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "DigraphPCPKernel/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "881393470b8d7864a949667cf3461546c3802f87295643a0a7a412b9b2b6d0dd",
+  "per_file_sha256": {
+    "DigraphPCPKernel.lean": "784aa5c62b7a02d25ac74d3c737461d44d07dc790c02ed413f3fbe7b23b67843",
+    "DigraphPCPKernel/Basic.lean": "7c289368b6a6ed884b5fd7591db0ddb5709ebe00f37eeb3350455f37befade5d",
+    "DigraphPCPKernel/Defs.lean": "272210d4605147a6a0bc8d89912df2d13770abc24abbad44bae6ba0a1b9da918",
+    "DigraphPCPKernel/Sanity.lean": "c2f28df43b7988b2a99bd365dc8e2acf39cff1b482704022aa3a96a31de25ef9",
+    "DigraphPCPKernel/Verify.lean": "f3334d646a76297b0b8b8ddc2bf4fc1386b937f50b3252497e82357c8b3605ce"
+  },
+  "inputs_sha256": {
+    "DigraphPCPKernel/Verify.lean": "f3334d646a76297b0b8b8ddc2bf4fc1386b937f50b3252497e82357c8b3605ce",
+    "DigraphPCPKernel.lean": "784aa5c62b7a02d25ac74d3c737461d44d07dc790c02ed413f3fbe7b23b67843",
+    "DigraphPCPKernel/Basic.lean": "7c289368b6a6ed884b5fd7591db0ddb5709ebe00f37eeb3350455f37befade5d",
+    "DigraphPCPKernel/Defs.lean": "272210d4605147a6a0bc8d89912df2d13770abc24abbad44bae6ba0a1b9da918",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "903daade51fed3d8d26f50b30fa2400925b9e65f3ad7c07a74ad262f5e7c522f"
+  },
+  "per_file_code_signatures": {
+    "DigraphPCPKernel.lean": {
+      "code_sha256": "0ff4da954c8a3306108f998ebbe84af2f2fab81b4e12e0fb997281ba5f3a94ae",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DigraphPCPKernel/Basic.lean": {
+      "code_sha256": "bbfcac53e523af8d334809c68783e0c082f7afe55768c39516baaa455440b037",
+      "code_lines": 378,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "mod_doc"
+        ],
+        [
+          220,
+          false,
+          "mod_doc"
+        ],
+        [
+          233,
+          false,
+          "mod_doc"
+        ],
+        [
+          364,
+          false,
+          "mod_doc"
+        ],
+        [
+          364,
+          false,
+          "decl_doc"
+        ],
+        [
+          370,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DigraphPCPKernel/Defs.lean": {
+      "code_sha256": "2964d43512604480707d8c7547d394272bef0e0e1310cc64b3dc954ba65fd08e",
+      "code_lines": 58,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DigraphPCPKernel/Sanity.lean": {
+      "code_sha256": "c2f28df43b7988b2a99bd365dc8e2acf39cff1b482704022aa3a96a31de25ef9",
+      "code_lines": 261,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          60,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          164,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "mod_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "mod_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": true,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DigraphPCPKernel/Verify.lean": {
+      "code_sha256": "bedd4cea5948e1a7331ee6bc500b6862b03ec3b06ac26823fbf87c9a8a6a71c9",
+      "code_lines": 4,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "903daade51fed3d8d26f50b30fa2400925b9e65f3ad7c07a74ad262f5e7c522f",
+    "lakefile.toml": "f6fc1fcbccbfde97ed7f539b0d20999213a44d9c40507acf2846fcd479c95654"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "DigraphPCPKernel.Sanity.pcWalk_but_not_hasPCPath_w_0_3",
+      "DigraphPCPKernel.Sanity.not_hasPCPath_c3Mono_1_0",
+      "DigraphPCPKernel.Sanity.ceCol_0_3_ne_3_0",
+      "DigraphPCPKernel.Sanity.ceAdj_0_3",
+      "DigraphPCPKernel.Sanity.allCyclesPC_c3Proper",
+      "DigraphPCPKernel.Sanity.ceCol_0_5_eq_3",
+      "DigraphPCPKernel.Sanity.not_allCyclesPC_c2Mono",
+      "DigraphPCPKernel.Sanity.isPCPKernel_c3Proper_singleton",
+      "DigraphPCPKernel.Sanity.hasPCPath_c3Proper_1_0",
+      "DigraphPCPKernel.Sanity.not_hasPCPath_self",
+      "DigraphPCPKernel.Sanity.not_isPCPKernel_e_full_by_independence_alone",
+      "DigraphPCPKernel.Sanity.not_ceAdj_6_0",
+      "DigraphPCPKernel.Sanity.not_allCyclesPC_c3Mono",
+      "DigraphPCPKernel.Sanity.not_exists_pcpKernel_c3Mono"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 7,
+    "negative_tests": 7,
+    "errors": []
+  },
+  "declarations_verified": 2,
+  "axioms_stdout_sha256": "ff231fcdaa52b6f1d7523244e13fbe17b3d0de3cbb55ef28ff119f666f539711",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel": "Not   (∀ (n : Nat) (adj : Fin n → Fin n → Prop) (col : Fin n → Fin n → Nat),     (∀ (u : Fin n), Not (adj u u)) →       DigraphPCPKernel.AllCyclesProperlyColored adj col → Exists fun S => DigraphPCPKernel.IsPCPKernel adj col S)",
+      "DigraphPCPKernel.ce_counterexample": "And (∀ (u : Fin 7), Not (DigraphPCPKernel.ceAdj u u))   (And (∀ (u v : Fin 7), DigraphPCPKernel.ceAdj u v → instLTNat.lt (DigraphPCPKernel.ceCol u v) 4)     (And (DigraphPCPKernel.AllCyclesProperlyColored DigraphPCPKernel.ceAdj DigraphPCPKernel.ceCol)       (Not (Exists fun S => DigraphPCPKernel.IsPCPKernel DigraphPCPKernel.ceAdj DigraphPCPKernel.ceCol S))))"
+    },
+    "verify_axiom_queries_count": 2,
+    "trusted_definition_surface": [
+      "DigraphPCPKernel.AllCyclesProperlyColored (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.AllCyclesProperlyColored._proof_1 (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.AllCyclesProperlyColored._proof_2 (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.HasPCPath (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.HasPCPath._proof_1 (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.HasPCPath._proof_2 (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.HasPCPath._proof_3 (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.IsPCPKernel (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.ceAdj (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.ceCol (DigraphPCPKernel.Defs)",
+      "DigraphPCPKernel.ceCol.match_1 (DigraphPCPKernel.Defs)"
+    ],
+    "custom_definition_count": 11,
+    "spec_comparator_checked": 8,
+    "spec_comparator_theorems_checked": 2,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel": "¬∀ (n : Nat) (adj : Fin n → Fin n → Prop) (col : Fin n → Fin n → Nat), (∀ (u : Fin n), ¬adj u u) → DigraphPCPKernel.AllCyclesProperlyColored adj col → ∃ (S : Fin n → Prop), DigraphPCPKernel.IsPCPKernel adj col S",
+      "DigraphPCPKernel.ce_counterexample": "(∀ (u : Fin 7), ¬DigraphPCPKernel.ceAdj u u) ∧ (∀ (u v : Fin 7), DigraphPCPKernel.ceAdj u v → DigraphPCPKernel.ceCol u v < 4) ∧ DigraphPCPKernel.AllCyclesProperlyColored DigraphPCPKernel.ceAdj DigraphPCPKernel.ceCol ∧ ¬∃ (S : Fin 7 → Prop), DigraphPCPKernel.IsPCPKernel DigraphPCPKernel.ceAdj DigraphPCPKernel.ceCol S"
+    },
+    "statement_sha256": {
+      "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel": "4ca109db1e918642e9b5cc5d91adbcf8a237f2a37028257812f93df6a222c658",
+      "DigraphPCPKernel.ce_counterexample": "11fdb4e0b73cf0a0dc4655f414b6067ff59db1cc74d467b8e015de89f527d450"
+    },
+    "binders": {
+      "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel": 0,
+      "DigraphPCPKernel.ce_counterexample": 0
+    },
+    "witness_coverage": {
+      "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel": "inapplicable",
+      "DigraphPCPKernel.ce_counterexample": "inapplicable"
+    },
+    "nonvacuity": {
+      "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel": "True",
+      "DigraphPCPKernel.ce_counterexample": "True"
+    },
+    "witnesses": {
+      "DigraphPCPKernel.ce_counterexample": [],
+      "DigraphPCPKernel.not_all_cycles_pc_has_pcp_kernel": []
+    },
+    "surface": [
+      "DigraphPCPKernel.IsPCPKernel",
+      "DigraphPCPKernel.HasPCPath",
+      "DigraphPCPKernel.AllCyclesProperlyColored",
+      "DigraphPCPKernel.ceCol",
+      "DigraphPCPKernel.ceAdj"
+    ],
+    "domain_model_surface": [
+      "DigraphPCPKernel.IsPCPKernel",
+      "DigraphPCPKernel.HasPCPath",
+      "DigraphPCPKernel.AllCyclesProperlyColored",
+      "DigraphPCPKernel.ceCol",
+      "DigraphPCPKernel.ceAdj"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "DigraphPCPKernel.AllCyclesProperlyColored",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DigraphPCPKernel.Sanity.wAdj",
+          "DigraphPCPKernel.Sanity.pcWalk_but_not_hasPCPath_w_0_3._proof_2",
+          "DigraphPCPKernel.Sanity.wCol",
+          "DigraphPCPKernel.Sanity.pcWalk_but_not_hasPCPath_w_0_3._proof_4",
+          "DigraphPCPKernel.Sanity.pcWalk_but_not_hasPCPath_w_0_3._proof_6",
+          "DigraphPCPKernel.HasPCPath"
+        ],
+        "name": "DigraphPCPKernel.Sanity.pcWalk_but_not_hasPCPath_w_0_3",
+        "statement": "(¬[0, 1, 2, 1, 3].Nodup ∧ 2 ≤ [0, 1, 2, 1, 3].length ∧ [0, 1, 2, 1, 3].head? = some 0 ∧ [0, 1, 2, 1, 3].getLast? = some 3 ∧ (∀ (i : Nat) (hi : i + 1 < [0, 1, 2, 1, 3].length), DigraphPCPKernel.Sanity.wAdj [0, 1, 2, 1, 3][i] [0, 1, 2, 1, 3][i + 1]) ∧ ∀ (i : Nat) (hi : i + 2 < [0, 1, 2, 1, 3].length), DigraphPCPKernel.Sanity.wCol [0, 1, 2, 1, 3][i] [0, 1, 2, 1, 3][i + 1] ≠ DigraphPCPKernel.Sanity.wCol [0, 1, 2, 1, 3][i + 1] [0, 1, 2, 1, 3][i + 2]) ∧ ¬DigraphPCPKernel.HasPCPath DigraphPCPKernel.Sanity.wAdj DigraphPCPKernel.Sanity.wCol 0 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DigraphPCPKernel.HasPCPath",
+          "DigraphPCPKernel.Sanity.c3Adj",
+          "DigraphPCPKernel.Sanity.c3MonoCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.not_hasPCPath_c3Mono_1_0",
+        "statement": "¬DigraphPCPKernel.HasPCPath DigraphPCPKernel.Sanity.c3Adj DigraphPCPKernel.Sanity.c3MonoCol 1 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DigraphPCPKernel.ceCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.ceCol_0_3_ne_3_0",
+        "statement": "DigraphPCPKernel.ceCol 0 3 ≠ DigraphPCPKernel.ceCol 3 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DigraphPCPKernel.ceAdj"
+        ],
+        "name": "DigraphPCPKernel.Sanity.ceAdj_0_3",
+        "statement": "DigraphPCPKernel.ceAdj 0 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DigraphPCPKernel.AllCyclesProperlyColored",
+          "DigraphPCPKernel.Sanity.c3Adj",
+          "DigraphPCPKernel.Sanity.c3ProperCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.allCyclesPC_c3Proper",
+        "statement": "DigraphPCPKernel.AllCyclesProperlyColored DigraphPCPKernel.Sanity.c3Adj DigraphPCPKernel.Sanity.c3ProperCol"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DigraphPCPKernel.ceCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.ceCol_0_5_eq_3",
+        "statement": "DigraphPCPKernel.ceCol 0 5 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DigraphPCPKernel.AllCyclesProperlyColored",
+          "DigraphPCPKernel.Sanity.c2Adj",
+          "DigraphPCPKernel.Sanity.c2MonoCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.not_allCyclesPC_c2Mono",
+        "statement": "¬DigraphPCPKernel.AllCyclesProperlyColored DigraphPCPKernel.Sanity.c2Adj DigraphPCPKernel.Sanity.c2MonoCol"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DigraphPCPKernel.IsPCPKernel",
+          "DigraphPCPKernel.Sanity.c3Adj",
+          "DigraphPCPKernel.Sanity.c3ProperCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.isPCPKernel_c3Proper_singleton",
+        "statement": "DigraphPCPKernel.IsPCPKernel DigraphPCPKernel.Sanity.c3Adj DigraphPCPKernel.Sanity.c3ProperCol fun (u : Fin 3) => u = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DigraphPCPKernel.HasPCPath",
+          "DigraphPCPKernel.Sanity.c3Adj",
+          "DigraphPCPKernel.Sanity.c3ProperCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.hasPCPath_c3Proper_1_0",
+        "statement": "DigraphPCPKernel.HasPCPath DigraphPCPKernel.Sanity.c3Adj DigraphPCPKernel.Sanity.c3ProperCol 1 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DigraphPCPKernel.HasPCPath"
+        ],
+        "name": "DigraphPCPKernel.Sanity.not_hasPCPath_self",
+        "statement": "∀ {n : Nat} (adj : Fin n → Fin n → Prop) (col : Fin n → Fin n → Nat) (u : Fin n), ¬DigraphPCPKernel.HasPCPath adj col u u"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DigraphPCPKernel.HasPCPath",
+          "DigraphPCPKernel.Sanity.eAdj",
+          "DigraphPCPKernel.Sanity.eCol",
+          "DigraphPCPKernel.IsPCPKernel"
+        ],
+        "name": "DigraphPCPKernel.Sanity.not_isPCPKernel_e_full_by_independence_alone",
+        "statement": "(∀ (u : Fin 2), ¬(fun (x : Fin 2) => True) u → ∃ (s : Fin 2), (fun (x : Fin 2) => True) s ∧ DigraphPCPKernel.HasPCPath DigraphPCPKernel.Sanity.eAdj DigraphPCPKernel.Sanity.eCol u s) ∧ DigraphPCPKernel.HasPCPath DigraphPCPKernel.Sanity.eAdj DigraphPCPKernel.Sanity.eCol 0 1 ∧ ¬DigraphPCPKernel.HasPCPath DigraphPCPKernel.Sanity.eAdj DigraphPCPKernel.Sanity.eCol 1 0 ∧ ¬DigraphPCPKernel.IsPCPKernel DigraphPCPKernel.Sanity.eAdj DigraphPCPKernel.Sanity.eCol fun (x : Fin 2) => True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DigraphPCPKernel.ceAdj"
+        ],
+        "name": "DigraphPCPKernel.Sanity.not_ceAdj_6_0",
+        "statement": "¬DigraphPCPKernel.ceAdj 6 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DigraphPCPKernel.AllCyclesProperlyColored",
+          "DigraphPCPKernel.Sanity.c3Adj",
+          "DigraphPCPKernel.Sanity.c3MonoCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.not_allCyclesPC_c3Mono",
+        "statement": "¬DigraphPCPKernel.AllCyclesProperlyColored DigraphPCPKernel.Sanity.c3Adj DigraphPCPKernel.Sanity.c3MonoCol"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DigraphPCPKernel.IsPCPKernel",
+          "DigraphPCPKernel.Sanity.c3Adj",
+          "DigraphPCPKernel.Sanity.c3MonoCol"
+        ],
+        "name": "DigraphPCPKernel.Sanity.not_exists_pcpKernel_c3Mono",
+        "statement": "¬∃ (S : Fin 3 → Prop), DigraphPCPKernel.IsPCPKernel DigraphPCPKernel.Sanity.c3Adj DigraphPCPKernel.Sanity.c3MonoCol S"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "DigraphPCPKernel.Sanity.allCyclesPC_c3Proper",
+        "DigraphPCPKernel.Sanity.ceAdj_0_3",
+        "DigraphPCPKernel.Sanity.ceCol_0_5_eq_3",
+        "DigraphPCPKernel.Sanity.hasPCPath_c3Proper_1_0",
+        "DigraphPCPKernel.Sanity.isPCPKernel_c3Proper_singleton",
+        "DigraphPCPKernel.Sanity.not_isPCPKernel_e_full_by_independence_alone",
+        "DigraphPCPKernel.Sanity.pcWalk_but_not_hasPCPath_w_0_3"
+      ],
+      "negative": [
+        "DigraphPCPKernel.Sanity.ceCol_0_3_ne_3_0",
+        "DigraphPCPKernel.Sanity.not_allCyclesPC_c2Mono",
+        "DigraphPCPKernel.Sanity.not_allCyclesPC_c3Mono",
+        "DigraphPCPKernel.Sanity.not_ceAdj_6_0",
+        "DigraphPCPKernel.Sanity.not_exists_pcpKernel_c3Mono",
+        "DigraphPCPKernel.Sanity.not_hasPCPath_c3Mono_1_0",
+        "DigraphPCPKernel.Sanity.not_hasPCPath_self"
+      ]
+    }
+  }
+}
